@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio de Pedro Lopes</title>
+        <style>
+            body {
+                background-image: url(imgs/bg1.jpg);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                align-items: center;
+            }
+            header {
+                text-align:center;
+                background-image: linear-gradient(to bottom, #2e8ad4, #99c1e0);
+                padding: 15px 0px 15px 0px;
+                margin-bottom: 10px;
+                border-bottom: 5px solid #70d5e2;
+                position: sticky
+            }
+            h1, h2, h3 {
+                margin: 0;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+            td {
+                padding: 10px;
+                vertical-align: top;
+            }
+            .bgfoto {
+                background-color: #99c1e0;
+                max-width: 800px;
+                justify-content: center;
+                align-items: center;
+                margin-left: auto;
+                margin-right: auto;
+                padding: 20px;
+                margin-top: -10px;
+                border-left: 5px solid #70d5e2;
+                border-right: 5px solid #70d5e2;
+                border-bottom: 5px solid #70d5e2;
+                border-radius: 0px 0px 5px 5px;
+            }
+            .fotos {
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+                margin-bottom: 10px;
+            }
+            .identificacao {
+                text-align:center;
+                padding-bottom: 18px;
+            }
+            .destaques {
+                padding-left: 20px;
+            }
+            .destaque {
+                padding: 2px;
+                margin-bottom: 5px;
+                transition: background-color 0.4s ease, font-size 0.4s ease;
+            }
+            .destaque:hover {
+                background-color: #dbdbff;
+                font-size: 1.1em;
+                cursor: default;
+            }
+            .textoprincipal {
+                text-align:center;
+            }
+        </style>
+    </head>
+<body>
+    <header>
+        <img src="imgs/logo1-removebg-preview.png" alt="Logo" style="width: 420px; height: auto;">
+    </header>
+    <div class="bgfoto">
+        <div class="fotos">
+            <img src="imgs/gato1.jpg" alt="Foto 1" width="100" height="100">
+            <img src="imgs/gato2.jpg" alt="Foto 2" width="100" height="100">
+            <img src="imgs/gato3.png" alt="Foto 3" width="100" height="100">
+            <img src="imgs/gato4.jpg" alt="Foto 4" width="100" height="100">
+            <img src="imgs/gato5.jpg" alt="Foto 5" width="100" height="100">
+            <img src="imgs/gato6.jpg" alt="Foto 6" width="100" height="100">
+        </div>
+        <h2 class="identificacao">Artista / Desenvolvedor / Designer</h2>
+        <table border="2" bordercolor="#373e3f" width="100%">
+            <tr>
+                <td width="33%" height="100%">
+                    <h3 class="textoprincipal">Destaques</h3>
+                    <ul class="destaques">
+                        <li class="destaque" class="primeirogato">Modelagem 3D e 2D em pixel art</li>
+                        <li class="destaque">Design de personagens</li>
+                        <li class="destaque">Desenvolvimento de Interfaces Web</li>
+                        <li class="destaque">Desenvolvimento fullstack de jogos</li>
+                        <li class="destaque">Trabalhos criativos de vetor e design para mídias sociais</li>
+                    </ul>
+                </td>
+                <td width="33%" height="100%">
+                    <h3 class="textoprincipal">Conquistas Profissionais</h3>
+                    <p class="destaque">Vencedor da Techno Game Jam 2026 em pvh RO<br></p>
+                    <p class="destaque">Participante de diversas game jams hospedadas mundialmente, como a GJ+</p>
+                    <a href="https://www.linkedin.com/in/pedropple/">Ver meu perfil no LinkedIn</a>
+                    <h3 class="textoprincipal">Envolvimento na Comunidade</h3>
+                    <p class="destaque">Líder da comissão filatrópica da empresa jr. ATLAS T.E.C<br></p>
+                    <p class="destaque">Diversos projetos em andamento e atualizados pelo GitHub</p>
+                    <a href="https://github.com/pedropple-droid">Visite meu GitHub</a>
+                </td>
+                <td width="33%" height="100%">
+                    <h3 class="textoprincipal">Qualificações Acadêmicas</h3>
+                    <p class="destaque">Estudante da primeira turma de ciência da computação pela Universidade Afya São Lucas, atualmente 4º período.</p>
+                    <h3 class="textoprincipal">Especializações:</h3>
+                    <ul>
+                        <li class="destaque">Desenvolvedor de jogos</li>
+                        <li class="destaque">Especialização em Programação Orientada à objetos</li>
+                        <li class="destaque">Setor Criativo</li>
+                        <li class="destaque">Designer Visual</li>
+                        <li class="destaque">Artista Independente</li>
+                        <li class="destaque">Desenvolvedor de Interfaces Web</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+        <h3 class="textoprincipal">Mídias sociais</h3>
+        <table border="2" width="100%" height="100%">
+            <tr>
+                <td style="text-align:center;">
+                    <a href="https://www.instagram.com/artnpixel_/" target="_blank" >Instagram Artístico</a>
+                    <br></br>
+                    <a href="https://www.instagram.com/_/" target="_blank">Instagram Pessoal</a>
+                </td>
+            </tr>
+        </table>
+        <br></br>
+        <footer style="text-align:center;">
+            © [2026] Todos os direitos reservados por Pedro Lopes
+        </footer>
+    </div>
+</body>
+</html>
